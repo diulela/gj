@@ -1,0 +1,28 @@
+.smh-mr-5{
+  margin-right: 5px;
+}
+.saf-manage-minw-168{
+  min-width: 168px;
+}
+.staff-manage-header-btn{
+  font-size: 12px;
+  color: #fff;
+}
+.staff-manage-box {
+  .screen-box {
+    padding: 0 24px;
+    .screen-item {
+      display: flex;
+      display: -webkit-flex;
+      align-items: center;
+      justify-content: center;
+
+      .sm-select-value {
+        font-size: 13px;
+        line-height: 1.1;
+        color: #fff;
+        margin-right: 4px;
+      }
+    }
+  }
+}

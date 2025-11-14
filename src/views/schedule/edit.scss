@@ -1,0 +1,77 @@
+@use "@/assets/varBase.scss" as *;
+.schedule-edit-box {
+  padding: 8px 0 0 $form-item-pl;
+  background-color: #fff;
+  .base-item {
+    padding-right: 14px;
+  }
+  .icon-bi-label {
+    align-self: flex-start;
+  }
+  .bi-value {
+    font-size: 14px;
+    line-height: 16px;
+    max-width: 285px;
+    .van-field__control {
+      font-size: 14px;
+    }
+    >div {
+      width: 100%;
+    }
+  }
+  .schedule-status-item {
+    padding: 0;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    .icon-bi-label {
+      align-self: center;
+    }
+  }
+  .schedule-finish-btn {
+    height: 20px;
+    min-width: 76px;
+    padding: 4px 14px;
+    font-size: 12px;
+    line-height: 1;
+    .van-button__loading .van-loading__spinner  {
+      width: 12px;
+      height: 12px;
+    }
+    div {
+      line-height: 1;
+    }
+  }
+  .schedule-pay-num {
+    font-size: 14px;
+    line-height: 1;
+    color: #6794F4;
+  }
+}
+
+.add-tag-title-box {
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-right: 26px;
+  font-size: 14px;
+  font-weight: 500;
+  gap: 10px;
+
+  .add-tag-box {
+    display: flex;
+    gap: 4px;
+    justify-content: center;
+    align-items: center;
+    color: #fcb056;
+
+    >img {
+      width: 18px;
+      height: 18px;
+    }
+  }
+}
+.form-upload-schedule-data-img {
+  padding-top: 20px;
+}

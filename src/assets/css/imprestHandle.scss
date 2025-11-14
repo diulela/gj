@@ -1,0 +1,49 @@
+.imprest-do-box{
+  padding-left: 8px;
+  padding-right: 8px;
+  padding-bottom: 32px;
+  min-height: 100vh;
+  .imprest-do-mt48{
+    margin-top: 48px;
+  }
+  .imprest-do-field{
+    margin-top: 32px;
+    height: 62px;
+    background-color: #fff;
+    border-radius: 8px;
+    width: 100%;
+    padding: 0 20px;
+    .van-cell{
+      padding: 0;
+      &::after{
+        display: none;
+      }
+      input{
+        &::-webkit-input-placeholder { /* Edge */
+          font-size: 13px;
+          color: #BFBFBF;
+        }
+        &::-ms-input-placeholder { /* Internet Explorer 10-11 */
+          font-size: 13px;
+          color: #BFBFBF;
+        }
+        &::placeholder {
+          font-size: 13px;
+          color: #BFBFBF;
+        }
+      }
+    }
+    .imprest-do-util{
+      font-size: 13px;
+      color: #0D0D0D;
+      margin-left: 10px;
+    }
+  }
+  .imprest-do-textarea{
+    margin-top: 20px  ;
+    .imp-do-area{
+      padding: 20px;
+      border-radius: 8px;
+    }
+  }
+}

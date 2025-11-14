@@ -1,0 +1,57 @@
+@import './base.css';
+@import './fonts/font.css';
+
+:root:root{
+  --van-picker-confirm-action-color: #FCB056;
+  --van-tabs-bottom-bar-color: #FCB056;
+  --van-popup-round-radius: 0;
+  --van-radio-checked-icon-color: #fff;
+  --van-radio-size: 14px;
+  --van-radio-dot-size: 6px;
+  --van-button-primary-background: #FCB056;
+  --van-button-primary-border-color: #FCB056;
+  --van-field-input-text-color: #0D0D0D;
+  --van-field-input-disabled-text-color: #FAE4D1;
+  --van-switch-on-background: #FCB056;
+  --van-button-radius: 18px;
+  --van-border-width: 0.75px;
+  --van-toast-text-min-width: 56px;
+  --van-cell-value-font-size: 13px;
+  --van-cell-line-height: 1;
+  /** 价格 */
+  --price-color-1: #2E869A;
+  /** 次要文字 */
+  --minor-text-color: #999999;
+  /* 分割线 */
+  --divider-color: #F0F0F0;
+  /** 文字按钮 */
+  --text-btn-color: #6794F4;
+
+  --van-font-size-md: 14px;
+}
+
+a,
+.green {
+  text-decoration: none;
+  color: hsla(160, 100%, 37%, 1);
+  transition: 0.4s;
+  padding: 3px;
+}
+
+@media (hover: hover) {
+  a:hover {
+    background-color: hsla(160, 100%, 37%, 0.2);
+  }
+}
+
+/* @media (min-width: 1024px) {
+  body {
+    display: flex;
+    place-items: center;
+  }
+} */
+
+.van-button.van-button--disabled{
+  background-color: #FEE7CC;
+  border-color: #FEE7CC;
+}

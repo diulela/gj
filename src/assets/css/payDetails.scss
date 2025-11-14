@@ -1,0 +1,129 @@
+@use "@/assets/varBase.scss" as *;
+.pay-details-state-img {
+  height: 48px;
+  width: 48px;
+}
+
+.pay-details-box {
+  // padding-top: 60px;
+  // min-height: 100vh;
+  padding: 28px 0 0 $form-item-pl;
+  padding-bottom: 10px;
+  background-color: #fff;
+
+  .pay-details-btn {
+    margin-top: 16px;
+  }
+
+  .pd-reject-btn-box {
+    margin-top: 38px;
+  }
+}
+
+.pay-details-dialog {
+  padding: 20px 24px;
+
+  .pd-dialog-content {
+    font-size: 15px;
+    line-height: 23px;
+    color: #0D0D0D;
+    text-align: center;
+  }
+}
+
+.pay-details-dialog-box {
+  &.van-dialog {
+    width: 240px;
+  }
+}
+
+.pay-details-reject-dialog {
+  &.van-dialog {
+    width: 296px;
+    .van-button--default {
+      background-color: #F5F5F5;
+    }
+  }
+}
+
+.pd-reject-box {
+  padding: 16px 8px 12px;
+
+  .pd-reject-header {
+    padding: 0 8px;
+    font-size: 15px;
+    color: #252626;
+    font-weight: 500;
+    line-height: 1.1;
+    word-break: break-all;
+  }
+
+  .pd-reject-content {
+    margin-top: 16px;
+
+    .pd-pz-field {
+      border-radius: 4px;
+    }
+  }
+}
+
+.pydtl-info-item{
+  padding: 24px 0 12px;
+  .pydtl-info-title{
+    font-size: 13px;
+    font-weight: 500;
+    color: #0D0D0D;
+  }
+  .pydtl-info-desc{
+    margin-top: 16px;
+    border: 1px solid #F5F5F5;
+    padding: 12px 12px 34px;
+    font-size: 13px;
+    line-height: 22px;
+    color: #0D0D0D;
+    border-radius: 6px;
+    line-height: 1.1;
+  }
+}
+.pydtl-val-item{
+  color: #595959;
+  font-size: 13px;
+  line-height: 1.1;
+  &.pydtl-color-err{
+    color: #E03121;
+  }
+}
+.updata-staff-box{
+  .form-textarea-t{
+    .form-textarea-tl{
+      font-size: 13px;
+      line-height: 1.1;
+      color: #0D0D0D;
+      span{
+        color: #E03121;
+        font-size: 14px;
+        margin-left: 2px;
+      }
+    }
+    .form-textarea-tr{
+      font-size: 12px;
+      color: #999999;
+      span{
+        color: #0D0D0D;
+      }
+    }
+  }
+  .form-textarea-b{
+    margin-top: 16px;
+    .form-textarea{
+      padding: 12px;
+      background-color: #F5F5F5;
+      border-radius: 6px;
+      &.van-field {
+        .van-field__control {
+          text-align: left;
+        }
+      }
+    }
+  }
+}

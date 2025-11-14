@@ -1,0 +1,27 @@
+@use "@/assets/varBase.scss" as *;
+.add-member-screen-box{
+  width: 100%;
+  padding: 20px 20px 0;
+  .add-member-screen{
+    border-bottom: $mian-style-border;
+  }
+}
+.add-member-screen{
+  height: 46px;
+  .ambs-l{
+    font-size: 14px;
+    color: #0D0D0D;
+    white-space: nowrap;
+    margin-right: 10px;
+  }
+  .ambs-r{
+    .ambs-r-label{
+      font-size: 14px;
+      color: #0D0D0D;
+      &.no-screen{
+        color: #BFBFBF;
+      }
+    }
+    
+  }
+}

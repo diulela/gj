@@ -1,0 +1,2222 @@
+[
+    {
+        "label": "阿比让",
+        "value": "Africa/Abidjan"
+    },
+    {
+        "label": "阿克拉",
+        "value": "Africa/Accra"
+    },
+    {
+        "label": "亚的斯亚贝巴",
+        "value": "Africa/Addis_Ababa"
+    },
+    {
+        "label": "阿尔及尔",
+        "value": "Africa/Algiers"
+    },
+    {
+        "label": "阿斯马拉",
+        "value": "Africa/Asmera"
+    },
+    {
+        "label": "厄立特里亚",
+        "value": "Africa/Asmara"
+    },
+    {
+        "label": "巴马科",
+        "value": "Africa/Bamako"
+    },
+    {
+        "label": "班吉",
+        "value": "Africa/Bangui"
+    },
+    {
+        "label": "班珠尔",
+        "value": "Africa/Banjul"
+    },
+    {
+        "label": "比绍",
+        "value": "Africa/Bissau"
+    },
+    {
+        "label": "布兰太尔",
+        "value": "Africa/Blantyre"
+    },
+    {
+        "label": "布拉柴维尔",
+        "value": "Africa/Brazzaville"
+    },
+    {
+        "label": "布琼布拉",
+        "value": "Africa/Bujumbura"
+    },
+    {
+        "label": "开罗",
+        "value": "Africa/Cairo"
+    },
+    {
+        "label": "卡萨布兰卡",
+        "value": "Africa/Casablanca"
+    },
+    {
+        "label": "休达",
+        "value": "Africa/Ceuta"
+    },
+    {
+        "label": "科纳克里",
+        "value": "Africa/Conakry"
+    },
+    {
+        "label": "达喀尔",
+        "value": "Africa/Dakar"
+    },
+    {
+        "label": "达累斯萨拉姆",
+        "value": "Africa/Dar_es_Salaam"
+    },
+    {
+        "label": "吉布提",
+        "value": "Africa/Djibouti"
+    },
+    {
+        "label": "杜阿拉",
+        "value": "Africa/Douala"
+    },
+    {
+        "label": "阿尤恩",
+        "value": "Africa/El_Aaiun"
+    },
+    {
+        "label": "弗里敦",
+        "value": "Africa/Freetown"
+    },
+    {
+        "label": "哈博罗内",
+        "value": "Africa/Gaborone"
+    },
+    {
+        "label": "哈拉雷",
+        "value": "Africa/Harare"
+    },
+    {
+        "label": "约翰内斯堡",
+        "value": "Africa/Johannesburg"
+    },
+    {
+        "label": "朱巴",
+        "value": "Africa/Juba"
+    },
+    {
+        "label": "坎帕拉",
+        "value": "Africa/Kampala"
+    },
+    {
+        "label": "喀土穆",
+        "value": "Africa/Khartoum"
+    },
+    {
+        "label": "基加利",
+        "value": "Africa/Kigali"
+    },
+    {
+        "label": "金沙萨",
+        "value": "Africa/Kinshasa"
+    },
+    {
+        "label": "拉各斯",
+        "value": "Africa/Lagos"
+    },
+    {
+        "label": "利伯维尔",
+        "value": "Africa/Libreville"
+    },
+    {
+        "label": "洛美",
+        "value": "Africa/Lome"
+    },
+    {
+        "label": "罗安达",
+        "value": "Africa/Luanda"
+    },
+    {
+        "label": "卢本巴希",
+        "value": "Africa/Lubumbashi"
+    },
+    {
+        "label": "卢萨卡",
+        "value": "Africa/Lusaka"
+    },
+    {
+        "label": "马拉博",
+        "value": "Africa/Malabo"
+    },
+    {
+        "label": "马普托",
+        "value": "Africa/Maputo"
+    },
+    {
+        "label": "马塞卢",
+        "value": "Africa/Maseru"
+    },
+    {
+        "label": "姆巴巴内",
+        "value": "Africa/Mbabane"
+    },
+    {
+        "label": "摩加迪沙",
+        "value": "Africa/Mogadishu"
+    },
+    {
+        "label": "蒙罗维亚",
+        "value": "Africa/Monrovia"
+    },
+    {
+        "label": "内罗毕",
+        "value": "Africa/Nairobi"
+    },
+    {
+        "label": "恩贾梅纳",
+        "value": "Africa/Ndjamena"
+    },
+    {
+        "label": "尼亚美",
+        "value": "Africa/Niamey"
+    },
+    {
+        "label": "努瓦克肖特",
+        "value": "Africa/Nouakchott"
+    },
+    {
+        "label": "瓦加杜古",
+        "value": "Africa/Ouagadougou"
+    },
+    {
+        "label": "波多诺伏",
+        "value": "Africa/Porto-Novo"
+    },
+    {
+        "label": "圣多美",
+        "value": "Africa/Sao_Tome"
+    },
+    {
+        "label": "廷巴克图",
+        "value": "Africa/Timbuktu"
+    },
+    {
+        "label": "的黎波里",
+        "value": "Africa/Tripoli"
+    },
+    {
+        "label": "突尼斯市",
+        "value": "Africa/Tunis"
+    },
+    {
+        "label": "温得和克",
+        "value": "Africa/Windhoek"
+    },
+    {
+        "label": "夏威夷-阿留申时间（埃达克）",
+        "value": "America/Adak"
+    },
+    {
+        "label": "埃达克岛",
+        "value": "America/Atka"
+    },
+    {
+        "label": "安克雷奇",
+        "value": "America/Anchorage"
+    },
+    {
+        "label": "安圭拉",
+        "value": "America/Anguilla"
+    },
+    {
+        "label": "安提瓜",
+        "value": "America/Antigua"
+    },
+    {
+        "label": "阿拉瓜伊纳",
+        "value": "America/Araguaina"
+    },
+    {
+        "label": "布宜诺斯艾利斯",
+        "value": "America/Argentina/Buenos_Aires"
+    },
+    {
+        "label": "卡塔马卡",
+        "value": "America/Argentina/Catamarca"
+    },
+    {
+        "label": "里瓦达维亚海军准将城",
+        "value": "America/Argentina/ComodRivadavia"
+    },
+    {
+        "label": "科尔多瓦",
+        "value": "America/Argentina/Cordoba"
+    },
+    {
+        "label": "胡胡伊",
+        "value": "America/Argentina/Jujuy"
+    },
+    {
+        "label": "拉里奥哈",
+        "value": "America/Argentina/La_Rioja"
+    },
+    {
+        "label": "门多萨",
+        "value": "America/Argentina/Mendoza"
+    },
+    {
+        "label": "里奥加耶戈斯",
+        "value": "America/Argentina/Rio_Gallegos"
+    },
+    {
+        "label": "萨尔塔",
+        "value": "America/Argentina/Salta"
+    },
+    {
+        "label": "圣胡安",
+        "value": "America/Argentina/San_Juan"
+    },
+    {
+        "label": "圣路易斯",
+        "value": "America/Argentina/San_Luis"
+    },
+    {
+        "label": "图库曼",
+        "value": "America/Argentina/Tucuman"
+    },
+    {
+        "label": "乌斯怀亚",
+        "value": "America/Argentina/Ushuaia"
+    },
+    {
+        "label": "阿鲁巴",
+        "value": "America/Aruba"
+    },
+    {
+        "label": "亚松森",
+        "value": "America/Asuncion"
+    },
+    {
+        "label": "阿蒂科肯",
+        "value": "America/Atikokan"
+    },
+    {
+        "label": "巴伊亚州",
+        "value": "America/Bahia"
+    },
+    {
+        "label": "巴伊亚班德拉斯",
+        "value": "America/Bahia_Banderas"
+    },
+    {
+        "label": "巴巴多斯",
+        "value": "America/Barbados"
+    },
+    {
+        "label": "贝伦",
+        "value": "America/Belem"
+    },
+    {
+        "label": "伯利兹",
+        "value": "America/Belize"
+    },
+    {
+        "label": "布朗萨布隆",
+        "value": "America/Blanc-Sablon"
+    },
+    {
+        "label": "博阿维斯塔",
+        "value": "America/Boa_Vista"
+    },
+    {
+        "label": "波哥大",
+        "value": "America/Bogota"
+    },
+    {
+        "label": "博伊西",
+        "value": "America/Boise"
+    },
+    {
+        "label": "布宜诺斯艾利斯",
+        "value": "America/Buenos_Aires"
+    },
+    {
+        "label": "剑桥湾",
+        "value": "America/Cambridge_Bay"
+    },
+    {
+        "label": "大坎普",
+        "value": "America/Campo_Grande"
+    },
+    {
+        "label": "坎昆",
+        "value": "America/Cancun"
+    },
+    {
+        "label": "加拉加斯",
+        "value": "America/Caracas"
+    },
+    {
+        "label": "卡塔马卡",
+        "value": "America/Catamarca"
+    },
+    {
+        "label": "卡宴",
+        "value": "America/Cayenne"
+    },
+    {
+        "label": "开曼群岛",
+        "value": "America/Cayman"
+    },
+    {
+        "label": "芝加哥",
+        "value": "America/Chicago"
+    },
+    {
+        "label": "奇瓦瓦",
+        "value": "America/Chihuahua"
+    },
+    {
+        "label": "华雷斯城",
+        "value": "America/Ciudad_Juarez"
+    },
+    {
+        "label": "阿蒂科肯",
+        "value": "America/Coral_Harbour"
+    },
+    {
+        "label": "科尔多瓦",
+        "value": "America/Cordoba"
+    },
+    {
+        "label": "哥斯达黎加",
+        "value": "America/Costa_Rica"
+    },
+    {
+        "label": "科伊艾克",
+        "value": "America/Coyhaique"
+    },
+    {
+        "label": "克雷斯顿",
+        "value": "America/Creston"
+    },
+    {
+        "label": "库亚巴",
+        "value": "America/Cuiaba"
+    },
+    {
+        "label": "库拉索",
+        "value": "America/Curacao"
+    },
+    {
+        "label": "丹马沙文",
+        "value": "America/Danmarkshavn"
+    },
+    {
+        "label": "道森城",
+        "value": "America/Dawson"
+    },
+    {
+        "label": "道森克里克",
+        "value": "America/Dawson_Creek"
+    },
+    {
+        "label": "丹佛",
+        "value": "America/Denver"
+    },
+    {
+        "label": "底特律",
+        "value": "America/Detroit"
+    },
+    {
+        "label": "多米尼克",
+        "value": "America/Dominica"
+    },
+    {
+        "label": "埃德蒙顿",
+        "value": "America/Edmonton"
+    },
+    {
+        "label": "埃鲁内佩",
+        "value": "America/Eirunepe"
+    },
+    {
+        "label": "萨尔瓦多",
+        "value": "America/El_Salvador"
+    },
+    {
+        "label": "恩塞纳达",
+        "value": "America/Ensenada"
+    },
+    {
+        "label": "纳尔逊堡",
+        "value": "America/Fort_Nelson"
+    },
+    {
+        "label": "韦恩堡",
+        "value": "America/Fort_Wayne"
+    },
+    {
+        "label": "福塔莱萨",
+        "value": "America/Fortaleza"
+    },
+    {
+        "label": "格莱斯湾",
+        "value": "America/Glace_Bay"
+    },
+    {
+        "label": "努克",
+        "value": "America/Godthab"
+    },
+    {
+        "label": "古斯湾",
+        "value": "America/Goose_Bay"
+    },
+    {
+        "label": "大特克岛",
+        "value": "America/Grand_Turk"
+    },
+    {
+        "label": "格林纳达",
+        "value": "America/Grenada"
+    },
+    {
+        "label": "瓜德罗普",
+        "value": "America/Guadeloupe"
+    },
+    {
+        "label": "危地马拉城",
+        "value": "America/Guatemala"
+    },
+    {
+        "label": "瓜亚基尔",
+        "value": "America/Guayaquil"
+    },
+    {
+        "label": "圭亚那",
+        "value": "America/Guyana"
+    },
+    {
+        "label": "哈利法克斯",
+        "value": "America/Halifax"
+    },
+    {
+        "label": "哈瓦那",
+        "value": "America/Havana"
+    },
+    {
+        "label": "埃莫西约",
+        "value": "America/Hermosillo"
+    },
+    {
+        "label": "印第安纳波利斯",
+        "value": "America/Indiana/Indianapolis"
+    },
+    {
+        "label": "印第安纳诺克斯",
+        "value": "America/Indiana/Knox"
+    },
+    {
+        "label": "印第安纳马伦戈",
+        "value": "America/Indiana/Marengo"
+    },
+    {
+        "label": "印第安纳彼得斯堡",
+        "value": "America/Indiana/Petersburg"
+    },
+    {
+        "label": "印第安纳特尔城",
+        "value": "America/Indiana/Tell_City"
+    },
+    {
+        "label": "印第安纳瑞士县",
+        "value": "America/Indiana/Vevay"
+    },
+    {
+        "label": "印第安纳文森斯",
+        "value": "America/Indiana/Vincennes"
+    },
+    {
+        "label": "威纳马克",
+        "value": "America/Indiana/Winamac"
+    },
+    {
+        "label": "印第安纳波利斯",
+        "value": "America/Indianapolis"
+    },
+    {
+        "label": "伊努维克",
+        "value": "America/Inuvik"
+    },
+    {
+        "label": "伊卡卢伊特",
+        "value": "America/Iqaluit"
+    },
+    {
+        "label": "牙买加",
+        "value": "America/Jamaica"
+    },
+    {
+        "label": "胡胡伊",
+        "value": "America/Jujuy"
+    },
+    {
+        "label": "朱诺",
+        "value": "America/Juneau"
+    },
+    {
+        "label": "路易维尔",
+        "value": "America/Kentucky/Louisville"
+    },
+    {
+        "label": "蒙蒂塞洛",
+        "value": "America/Kentucky/Monticello"
+    },
+    {
+        "label": "诺克斯",
+        "value": "America/Knox_IN"
+    },
+    {
+        "label": "波内赫",
+        "value": "America/Kralendijk"
+    },
+    {
+        "label": "拉巴斯",
+        "value": "America/La_Paz"
+    },
+    {
+        "label": "利马",
+        "value": "America/Lima"
+    },
+    {
+        "label": "洛杉矶",
+        "value": "America/Los_Angeles"
+    },
+    {
+        "label": "路易维尔",
+        "value": "America/Louisville"
+    },
+    {
+        "label": "圣马丁岛",
+        "value": "America/Lower_Princes"
+    },
+    {
+        "label": "马塞约",
+        "value": "America/Maceio"
+    },
+    {
+        "label": "马那瓜",
+        "value": "America/Managua"
+    },
+    {
+        "label": "马瑙斯",
+        "value": "America/Manaus"
+    },
+    {
+        "label": "马里戈特",
+        "value": "America/Marigot"
+    },
+    {
+        "label": "马提尼克",
+        "value": "America/Martinique"
+    },
+    {
+        "label": "马塔莫罗斯",
+        "value": "America/Matamoros"
+    },
+    {
+        "label": "马萨特兰",
+        "value": "America/Mazatlan"
+    },
+    {
+        "label": "门多萨",
+        "value": "America/Mendoza"
+    },
+    {
+        "label": "梅诺米尼",
+        "value": "America/Menominee"
+    },
+    {
+        "label": "梅里达",
+        "value": "America/Merida"
+    },
+    {
+        "label": "梅特拉卡特拉",
+        "value": "America/Metlakatla"
+    },
+    {
+        "label": "墨西哥城",
+        "value": "America/Mexico_City"
+    },
+    {
+        "label": "密克隆岛",
+        "value": "America/Miquelon"
+    },
+    {
+        "label": "蒙克顿",
+        "value": "America/Moncton"
+    },
+    {
+        "label": "蒙特雷",
+        "value": "America/Monterrey"
+    },
+    {
+        "label": "蒙得维的亚",
+        "value": "America/Montevideo"
+    },
+    {
+        "label": "蒙特利尔",
+        "value": "America/Montreal"
+    },
+    {
+        "label": "蒙特塞拉特",
+        "value": "America/Montserrat"
+    },
+    {
+        "label": "拿骚县",
+        "value": "America/Nassau"
+    },
+    {
+        "label": "纽约",
+        "value": "America/New_York"
+    },
+    {
+        "label": "尼皮贡",
+        "value": "America/Nipigon"
+    },
+    {
+        "label": "诺姆",
+        "value": "America/Nome"
+    },
+    {
+        "label": "费尔南多-迪诺罗尼亚",
+        "value": "America/Noronha"
+    },
+    {
+        "label": "比乌拉",
+        "value": "America/North_Dakota/Beulah"
+    },
+    {
+        "label": "森特",
+        "value": "America/North_Dakota/Center"
+    },
+    {
+        "label": "新塞勒姆",
+        "value": "America/North_Dakota/New_Salem"
+    },
+    {
+        "label": "努克",
+        "value": "America/Nuuk"
+    },
+    {
+        "label": "奥希纳加",
+        "value": "America/Ojinaga"
+    },
+    {
+        "label": "巴拿马城",
+        "value": "America/Panama"
+    },
+    {
+        "label": "庞纳唐",
+        "value": "America/Pangnirtung"
+    },
+    {
+        "label": "帕拉马里博",
+        "value": "America/Paramaribo"
+    },
+    {
+        "label": "凤凰城",
+        "value": "America/Phoenix"
+    },
+    {
+        "label": "太子港",
+        "value": "America/Port-au-Prince"
+    },
+    {
+        "label": "西班牙港",
+        "value": "America/Port_of_Spain"
+    },
+    {
+        "label": "阿克雷港",
+        "value": "America/Porto_Acre"
+    },
+    {
+        "label": "波多韦柳",
+        "value": "America/Porto_Velho"
+    },
+    {
+        "label": "波多黎各",
+        "value": "America/Puerto_Rico"
+    },
+    {
+        "label": "蓬塔阿雷纳斯",
+        "value": "America/Punta_Arenas"
+    },
+    {
+        "label": "雷尼河城",
+        "value": "America/Rainy_River"
+    },
+    {
+        "label": "兰今湾",
+        "value": "America/Rankin_Inlet"
+    },
+    {
+        "label": "累西腓",
+        "value": "America/Recife"
+    },
+    {
+        "label": "里贾纳",
+        "value": "America/Regina"
+    },
+    {
+        "label": "雷索卢特",
+        "value": "America/Resolute"
+    },
+    {
+        "label": "里约布兰科",
+        "value": "America/Rio_Branco"
+    },
+    {
+        "label": "罗萨里奥",
+        "value": "America/Rosario"
+    },
+    {
+        "label": "圣伊莎贝尔",
+        "value": "America/Santa_Isabel"
+    },
+    {
+        "label": "圣塔伦",
+        "value": "America/Santarem"
+    },
+    {
+        "label": "圣地亚哥",
+        "value": "America/Santiago"
+    },
+    {
+        "label": "圣多明各",
+        "value": "America/Santo_Domingo"
+    },
+    {
+        "label": "圣保罗",
+        "value": "America/Sao_Paulo"
+    },
+    {
+        "label": "斯科斯比松",
+        "value": "America/Scoresbysund"
+    },
+    {
+        "label": "希普罗克",
+        "value": "America/Shiprock"
+    },
+    {
+        "label": "锡特卡",
+        "value": "America/Sitka"
+    },
+    {
+        "label": "圣巴泰勒米",
+        "value": "America/St_Barthelemy"
+    },
+    {
+        "label": "圣约翰斯",
+        "value": "America/St_Johns"
+    },
+    {
+        "label": "圣基茨",
+        "value": "America/St_Kitts"
+    },
+    {
+        "label": "圣卢西亚",
+        "value": "America/St_Lucia"
+    },
+    {
+        "label": "圣托马斯",
+        "value": "America/St_Thomas"
+    },
+    {
+        "label": "圣文森特",
+        "value": "America/St_Vincent"
+    },
+    {
+        "label": "斯威夫特卡伦特",
+        "value": "America/Swift_Current"
+    },
+    {
+        "label": "特古西加尔巴",
+        "value": "America/Tegucigalpa"
+    },
+    {
+        "label": "图勒",
+        "value": "America/Thule"
+    },
+    {
+        "label": "桑德贝",
+        "value": "America/Thunder_Bay"
+    },
+    {
+        "label": "提华纳",
+        "value": "America/Tijuana"
+    },
+    {
+        "label": "多伦多",
+        "value": "America/Toronto"
+    },
+    {
+        "label": "托尔托拉",
+        "value": "America/Tortola"
+    },
+    {
+        "label": "温哥华",
+        "value": "America/Vancouver"
+    },
+    {
+        "label": "圣托马斯",
+        "value": "America/Virgin"
+    },
+    {
+        "label": "怀特霍斯",
+        "value": "America/Whitehorse"
+    },
+    {
+        "label": "温尼伯",
+        "value": "America/Winnipeg"
+    },
+    {
+        "label": "亚库塔特",
+        "value": "America/Yakutat"
+    },
+    {
+        "label": "耶洛奈夫",
+        "value": "America/Yellowknife"
+    },
+    {
+        "label": "凯西站",
+        "value": "Antarctica/Casey"
+    },
+    {
+        "label": "戴维斯站",
+        "value": "Antarctica/Davis"
+    },
+    {
+        "label": "迪蒙·迪维尔站",
+        "value": "Antarctica/DumontDUrville"
+    },
+    {
+        "label": "麦夸里岛",
+        "value": "Antarctica/Macquarie"
+    },
+    {
+        "label": "莫森站",
+        "value": "Antarctica/Mawson"
+    },
+    {
+        "label": "麦克默多站",
+        "value": "Antarctica/McMurdo"
+    },
+    {
+        "label": "帕尔默站",
+        "value": "Antarctica/Palmer"
+    },
+    {
+        "label": "罗瑟拉站",
+        "value": "Antarctica/Rothera"
+    },
+    {
+        "label": "阿蒙森-斯科特站",
+        "value": "Antarctica/South_Pole"
+    },
+    {
+        "label": "昭和站",
+        "value": "Antarctica/Syowa"
+    },
+    {
+        "label": "特罗尔站",
+        "value": "Antarctica/Troll"
+    },
+    {
+        "label": "东方站",
+        "value": "Antarctica/Vostok"
+    },
+    {
+        "label": "朗伊尔城",
+        "value": "Arctic/Longyearbyen"
+    },
+    {
+        "label": "亚丁",
+        "value": "Asia/Aden"
+    },
+    {
+        "label": "阿拉木图",
+        "value": "Asia/Almaty"
+    },
+    {
+        "label": "安曼",
+        "value": "Asia/Amman"
+    },
+    {
+        "label": "阿纳德尔",
+        "value": "Asia/Anadyr"
+    },
+    {
+        "label": "阿克套",
+        "value": "Asia/Aqtau"
+    },
+    {
+        "label": "阿克托别",
+        "value": "Asia/Aqtobe"
+    },
+    {
+        "label": "阿什哈巴德",
+        "value": "Asia/Ashgabat"
+    },
+    {
+        "label": "土库曼斯坦",
+        "value": "Asia/Ashkhabad"
+    },
+    {
+        "label": "阿特劳",
+        "value": "Asia/Atyrau"
+    },
+    {
+        "label": "巴格达",
+        "value": "Asia/Baghdad"
+    },
+    {
+        "label": "麦纳麦",
+        "value": "Asia/Bahrain"
+    },
+    {
+        "label": "巴库",
+        "value": "Asia/Baku"
+    },
+    {
+        "label": "曼谷",
+        "value": "Asia/Bangkok"
+    },
+    {
+        "label": "巴尔瑙尔",
+        "value": "Asia/Barnaul"
+    },
+    {
+        "label": "贝鲁特",
+        "value": "Asia/Beirut"
+    },
+    {
+        "label": "比什凯克",
+        "value": "Asia/Bishkek"
+    },
+    {
+        "label": "斯里巴加湾市",
+        "value": "Asia/Brunei"
+    },
+    {
+        "label": "加尔各答",
+        "value": "Asia/Calcutta"
+    },
+    {
+        "label": "印度",
+        "value": "Asia/Kolkata"
+    },
+    {
+        "label": "赤塔",
+        "value": "Asia/Chita"
+    },
+    {
+        "label": "乔巴山",
+        "value": "Asia/Choibalsan"
+    },
+    {
+        "label": "科伦坡",
+        "value": "Asia/Colombo"
+    },
+    {
+        "label": "大马士革",
+        "value": "Asia/Damascus"
+    },
+    {
+        "label": "达卡",
+        "value": "Asia/Dhaka"
+    },
+    {
+        "label": "帝力",
+        "value": "Asia/Dili"
+    },
+    {
+        "label": "迪拜",
+        "value": "Asia/Dubai"
+    },
+    {
+        "label": "杜尚别",
+        "value": "Asia/Dushanbe"
+    },
+    {
+        "label": "法马古斯塔",
+        "value": "Asia/Famagusta"
+    },
+    {
+        "label": "加沙",
+        "value": "Asia/Gaza"
+    },
+    {
+        "label": "希伯伦",
+        "value": "Asia/Hebron"
+    },
+    {
+        "label": "胡志明市",
+        "value": "Asia/Ho_Chi_Minh"
+    },
+    {
+        "label": "北京",
+        "value": "Asia/Shanghai"
+    },
+    {
+        "label": "哈尔滨",
+        "value": "Asia/Harbin"
+    },
+    {
+        "label": "乌鲁木齐",
+        "value": "Asia/Urumqi"
+    },
+    {
+        "label": "重庆",
+        "value": "Asia/Chongqing"
+    },
+    {
+        "label": "香港",
+        "value": "Asia/Hong_Kong"
+    },
+    {
+        "label": "澳门",
+        "value": "Asia/Macau"
+    },
+    {
+        "label": "台北",
+        "value": "Asia/Taipei"
+    },
+    {
+        "label": "中国标准时间",
+        "value": "PRC"
+    },
+    {
+        "label": "香港标准时间",
+        "value": "Hongkong"
+    },
+    {
+        "label": "澳门标准时间",
+        "value": "Asia/Macao"
+    },
+    {
+        "label": "台湾标准时间",
+        "value": "ROC"
+    },
+    {
+        "label": "科布多",
+        "value": "Asia/Hovd"
+    },
+    {
+        "label": "伊尔库茨克",
+        "value": "Asia/Irkutsk"
+    },
+    {
+        "label": "伊斯坦布尔",
+        "value": "Asia/Istanbul"
+    },
+    {
+        "label": "雅加达",
+        "value": "Asia/Jakarta"
+    },
+    {
+        "label": "查亚普拉",
+        "value": "Asia/Jayapura"
+    },
+    {
+        "label": "耶路撒冷",
+        "value": "Asia/Jerusalem"
+    },
+    {
+        "label": "喀布尔",
+        "value": "Asia/Kabul"
+    },
+    {
+        "label": "堪察加",
+        "value": "Asia/Kamchatka"
+    },
+    {
+        "label": "卡拉奇",
+        "value": "Asia/Karachi"
+    },
+    {
+        "label": "喀什",
+        "value": "Asia/Kashgar"
+    },
+    {
+        "label": "尼泊尔",
+        "value": "Asia/Kathmandu"
+    },
+    {
+        "label": "加德满都",
+        "value": "Asia/Katmandu"
+    },
+    {
+        "label": "汉德加",
+        "value": "Asia/Khandyga"
+    },
+    {
+        "label": "克拉斯诺亚尔斯克",
+        "value": "Asia/Krasnoyarsk"
+    },
+    {
+        "label": "吉隆坡",
+        "value": "Asia/Kuala_Lumpur"
+    },
+    {
+        "label": "古晋",
+        "value": "Asia/Kuching"
+    },
+    {
+        "label": "科威特城",
+        "value": "Asia/Kuwait"
+    },
+    {
+        "label": "马加丹",
+        "value": "Asia/Magadan"
+    },
+    {
+        "label": "望加锡",
+        "value": "Asia/Makassar"
+    },
+    {
+        "label": "马尼拉",
+        "value": "Asia/Manila"
+    },
+    {
+        "label": "马斯喀特",
+        "value": "Asia/Muscat"
+    },
+    {
+        "label": "尼科西亚",
+        "value": "Asia/Nicosia"
+    },
+    {
+        "label": "新库兹涅茨克",
+        "value": "Asia/Novokuznetsk"
+    },
+    {
+        "label": "新西伯利亚",
+        "value": "Asia/Novosibirsk"
+    },
+    {
+        "label": "鄂木斯克",
+        "value": "Asia/Omsk"
+    },
+    {
+        "label": "乌拉尔",
+        "value": "Asia/Oral"
+    },
+    {
+        "label": "金边",
+        "value": "Asia/Phnom_Penh"
+    },
+    {
+        "label": "坤甸",
+        "value": "Asia/Pontianak"
+    },
+    {
+        "label": "平壤",
+        "value": "Asia/Pyongyang"
+    },
+    {
+        "label": "多哈",
+        "value": "Asia/Qatar"
+    },
+    {
+        "label": "库斯塔奈",
+        "value": "Asia/Qostanay"
+    },
+    {
+        "label": "克孜勒奥尔达",
+        "value": "Asia/Qyzylorda"
+    },
+    {
+        "label": "仰光",
+        "value": "Asia/Rangoon"
+    },
+    {
+        "label": "缅甸",
+        "value": "Asia/Yangon"
+    },
+    {
+        "label": "利雅得",
+        "value": "Asia/Riyadh"
+    },
+    {
+        "label": "胡志明市",
+        "value": "Asia/Saigon"
+    },
+    {
+        "label": "南萨哈林斯克",
+        "value": "Asia/Sakhalin"
+    },
+    {
+        "label": "撒马尔罕",
+        "value": "Asia/Samarkand"
+    },
+    {
+        "label": "首尔",
+        "value": "Asia/Seoul"
+    },
+    {
+        "label": "韩国",
+        "value": "ROK"
+    },
+    {
+        "label": "新加坡",
+        "value": "Asia/Singapore"
+    },
+    {
+        "label": "新加坡标准时间",
+        "value": "Singapore"
+    },
+    {
+        "label": "中科雷姆斯克",
+        "value": "Asia/Srednekolymsk"
+    },
+    {
+        "label": "塔什干",
+        "value": "Asia/Tashkent"
+    },
+    {
+        "label": "第比利斯",
+        "value": "Asia/Tbilisi"
+    },
+    {
+        "label": "德黑兰",
+        "value": "Asia/Tehran"
+    },
+    {
+        "label": "特拉维夫",
+        "value": "Asia/Tel_Aviv"
+    },
+    {
+        "label": "不丹",
+        "value": "Asia/Thimbu"
+    },
+    {
+        "label": "廷布",
+        "value": "Asia/Thimphu"
+    },
+    {
+        "label": "东京",
+        "value": "Asia/Tokyo"
+    },
+    {
+        "label": "日本",
+        "value": "Japan"
+    },
+    {
+        "label": "托木斯克",
+        "value": "Asia/Tomsk"
+    },
+    {
+        "label": "望加锡",
+        "value": "Asia/Ujung_Pandang"
+    },
+    {
+        "label": "乌兰巴托",
+        "value": "Asia/Ulaanbaatar"
+    },
+    {
+        "label": "乌斯季内拉",
+        "value": "Asia/Ust-Nera"
+    },
+    {
+        "label": "万象",
+        "value": "Asia/Vientiane"
+    },
+    {
+        "label": "符拉迪沃斯托克",
+        "value": "Asia/Vladivostok"
+    },
+    {
+        "label": "雅库茨克",
+        "value": "Asia/Yakutsk"
+    },
+    {
+        "label": "叶卡捷琳堡",
+        "value": "Asia/Yekaterinburg"
+    },
+    {
+        "label": "埃里温",
+        "value": "Asia/Yerevan"
+    },
+    {
+        "label": "亚速尔群岛",
+        "value": "Atlantic/Azores"
+    },
+    {
+        "label": "百慕大",
+        "value": "Atlantic/Bermuda"
+    },
+    {
+        "label": "加那利群岛",
+        "value": "Atlantic/Canary"
+    },
+    {
+        "label": "佛得角",
+        "value": "Atlantic/Cape_Verde"
+    },
+    {
+        "label": "法罗群岛",
+        "value": "Atlantic/Faeroe"
+    },
+    {
+        "label": "法罗群岛",
+        "value": "Atlantic/Faroe"
+    },
+    {
+        "label": "扬马延岛",
+        "value": "Atlantic/Jan_Mayen"
+    },
+    {
+        "label": "马德拉群岛",
+        "value": "Atlantic/Madeira"
+    },
+    {
+        "label": "雷克雅未克",
+        "value": "Atlantic/Reykjavik"
+    },
+    {
+        "label": "南乔治亚岛",
+        "value": "Atlantic/South_Georgia"
+    },
+    {
+        "label": "圣赫勒拿岛",
+        "value": "Atlantic/St_Helena"
+    },
+    {
+        "label": "斯坦利港",
+        "value": "Atlantic/Stanley"
+    },
+    {
+        "label": "澳大利亚首都领地",
+        "value": "Australia/ACT"
+    },
+    {
+        "label": "阿德莱德",
+        "value": "Australia/Adelaide"
+    },
+    {
+        "label": "布里斯班",
+        "value": "Australia/Brisbane"
+    },
+    {
+        "label": "布罗肯希尔",
+        "value": "Australia/Broken_Hill"
+    },
+    {
+        "label": "堪培拉",
+        "value": "Australia/Canberra"
+    },
+    {
+        "label": "库里",
+        "value": "Australia/Currie"
+    },
+    {
+        "label": "达尔文",
+        "value": "Australia/Darwin"
+    },
+    {
+        "label": "尤克拉",
+        "value": "Australia/Eucla"
+    },
+    {
+        "label": "霍巴特",
+        "value": "Australia/Hobart"
+    },
+    {
+        "label": "豪勋爵岛标准时间",
+        "value": "Australia/LHI"
+    },
+    {
+        "label": "豪勋爵岛",
+        "value": "Australia/Lord_Howe"
+    },
+    {
+        "label": "林德曼岛",
+        "value": "Australia/Lindeman"
+    },
+    {
+        "label": "墨尔本",
+        "value": "Australia/Melbourne"
+    },
+    {
+        "label": "新南威尔士州",
+        "value": "Australia/NSW"
+    },
+    {
+        "label": "北领地",
+        "value": "Australia/North"
+    },
+    {
+        "label": "珀斯",
+        "value": "Australia/Perth"
+    },
+    {
+        "label": "昆士兰州",
+        "value": "Australia/Queensland"
+    },
+    {
+        "label": "南澳大利亚州",
+        "value": "Australia/South"
+    },
+    {
+        "label": "悉尼",
+        "value": "Australia/Sydney"
+    },
+    {
+        "label": "塔斯马尼亚州",
+        "value": "Australia/Tasmania"
+    },
+    {
+        "label": "维多利亚州",
+        "value": "Australia/Victoria"
+    },
+    {
+        "label": "西澳大利亚州",
+        "value": "Australia/West"
+    },
+    {
+        "label": "延科温纳",
+        "value": "Australia/Yancowinna"
+    },
+    {
+        "label": "阿克雷州",
+        "value": "Brazil/Acre"
+    },
+    {
+        "label": "费尔南多-迪诺罗尼亚",
+        "value": "Brazil/DeNoronha"
+    },
+    {
+        "label": "东部时区",
+        "value": "Brazil/East"
+    },
+    {
+        "label": "西部时区",
+        "value": "Brazil/West"
+    },
+    {
+        "label": "中欧时间",
+        "value": "CET"
+    },
+    {
+        "label": "北美中部时间",
+        "value": "CST6CDT"
+    },
+    {
+        "label": "大西洋时区",
+        "value": "Canada/Atlantic"
+    },
+    {
+        "label": "加拿大-中部时区",
+        "value": "Canada/Central"
+    },
+    {
+        "label": "加拿大-东部时区",
+        "value": "Canada/Eastern"
+    },
+    {
+        "label": "加拿大-山地时区",
+        "value": "Canada/Mountain"
+    },
+    {
+        "label": "纽芬兰时区",
+        "value": "Canada/Newfoundland"
+    },
+    {
+        "label": "加拿大-太平洋时区",
+        "value": "Canada/Pacific"
+    },
+    {
+        "label": "萨斯喀彻温省",
+        "value": "Canada/Saskatchewan"
+    },
+    {
+        "label": "加拿大-育空地区",
+        "value": "Canada/Yukon"
+    },
+    {
+        "label": "智利大陆",
+        "value": "Chile/Continental"
+    },
+    {
+        "label": "复活节岛",
+        "value": "Chile/EasterIsland"
+    },
+    {
+        "label": "古巴",
+        "value": "Cuba"
+    },
+    {
+        "label": "东欧时间",
+        "value": "EET"
+    },
+    {
+        "label": "北美东部标准时间",
+        "value": "EST"
+    },
+    {
+        "label": "北美东部时间",
+        "value": "EST5EDT"
+    },
+    {
+        "label": "埃及",
+        "value": "Egypt"
+    },
+    {
+        "label": "爱尔兰",
+        "value": "Eire"
+    },
+    {
+        "label": "协调世界时",
+        "value": "Etc/Universal"
+    },
+    {
+        "label": "协调世界时（UCT）",
+        "value": "Etc/UCT"
+    },
+    {
+        "label": "协调世界时（UTC）",
+        "value": "Etc/UTC"
+    },
+    {
+        "label": "协调世界时（GMT）",
+        "value": "UCT"
+    },
+    {
+        "label": "阿姆斯特丹",
+        "value": "Europe/Amsterdam"
+    },
+    {
+        "label": "安道尔",
+        "value": "Europe/Andorra"
+    },
+    {
+        "label": "阿斯特拉罕",
+        "value": "Europe/Astrakhan"
+    },
+    {
+        "label": "雅典",
+        "value": "Europe/Athens"
+    },
+    {
+        "label": "贝尔法斯特",
+        "value": "Europe/Belfast"
+    },
+    {
+        "label": "贝尔格莱德",
+        "value": "Europe/Belgrade"
+    },
+    {
+        "label": "柏林",
+        "value": "Europe/Berlin"
+    },
+    {
+        "label": "布拉迪斯拉发",
+        "value": "Europe/Bratislava"
+    },
+    {
+        "label": "布鲁塞尔",
+        "value": "Europe/Brussels"
+    },
+    {
+        "label": "布加勒斯特",
+        "value": "Europe/Bucharest"
+    },
+    {
+        "label": "布达佩斯",
+        "value": "Europe/Budapest"
+    },
+    {
+        "label": "布辛根",
+        "value": "Europe/Busingen"
+    },
+    {
+        "label": "基希讷乌",
+        "value": "Europe/Chisinau"
+    },
+    {
+        "label": "哥本哈根",
+        "value": "Europe/Copenhagen"
+    },
+    {
+        "label": "都柏林",
+        "value": "Europe/Dublin"
+    },
+    {
+        "label": "直布罗陀",
+        "value": "Europe/Gibraltar"
+    },
+    {
+        "label": "根西岛",
+        "value": "Europe/Guernsey"
+    },
+    {
+        "label": "赫尔辛基",
+        "value": "Europe/Helsinki"
+    },
+    {
+        "label": "马恩岛",
+        "value": "Europe/Isle_of_Man"
+    },
+    {
+        "label": "伊斯坦布尔",
+        "value": "Europe/Istanbul"
+    },
+    {
+        "label": "泽西岛",
+        "value": "Europe/Jersey"
+    },
+    {
+        "label": "加里宁格勒",
+        "value": "Europe/Kaliningrad"
+    },
+    {
+        "label": "基辅",
+        "value": "Europe/Kiev"
+    },
+    {
+        "label": "基洛夫",
+        "value": "Europe/Kirov"
+    },
+    {
+        "label": "乌克兰",
+        "value": "Europe/Kyiv"
+    },
+    {
+        "label": "里斯本",
+        "value": "Europe/Lisbon"
+    },
+    {
+        "label": "卢布尔雅那",
+        "value": "Europe/Ljubljana"
+    },
+    {
+        "label": "伦敦",
+        "value": "Europe/London"
+    },
+    {
+        "label": "卢森堡",
+        "value": "Europe/Luxembourg"
+    },
+    {
+        "label": "马德里",
+        "value": "Europe/Madrid"
+    },
+    {
+        "label": "马耳他",
+        "value": "Europe/Malta"
+    },
+    {
+        "label": "玛丽港",
+        "value": "Europe/Mariehamn"
+    },
+    {
+        "label": "明斯克",
+        "value": "Europe/Minsk"
+    },
+    {
+        "label": "摩纳哥",
+        "value": "Europe/Monaco"
+    },
+    {
+        "label": "莫斯科",
+        "value": "Europe/Moscow"
+    },
+    {
+        "label": "尼科西亚",
+        "value": "Europe/Nicosia"
+    },
+    {
+        "label": "奥斯陆",
+        "value": "Europe/Oslo"
+    },
+    {
+        "label": "巴黎",
+        "value": "Europe/Paris"
+    },
+    {
+        "label": "波德戈里察",
+        "value": "Europe/Podgorica"
+    },
+    {
+        "label": "布拉格",
+        "value": "Europe/Prague"
+    },
+    {
+        "label": "里加",
+        "value": "Europe/Riga"
+    },
+    {
+        "label": "罗马",
+        "value": "Europe/Rome"
+    },
+    {
+        "label": "萨马拉",
+        "value": "Europe/Samara"
+    },
+    {
+        "label": "圣马力诺",
+        "value": "Europe/San_Marino"
+    },
+    {
+        "label": "萨拉热窝",
+        "value": "Europe/Sarajevo"
+    },
+    {
+        "label": "萨拉托夫",
+        "value": "Europe/Saratov"
+    },
+    {
+        "label": "辛菲罗波尔",
+        "value": "Europe/Simferopol"
+    },
+    {
+        "label": "斯科普里",
+        "value": "Europe/Skopje"
+    },
+    {
+        "label": "索非亚",
+        "value": "Europe/Sofia"
+    },
+    {
+        "label": "斯德哥尔摩",
+        "value": "Europe/Stockholm"
+    },
+    {
+        "label": "塔林",
+        "value": "Europe/Tallinn"
+    },
+    {
+        "label": "地拉那",
+        "value": "Europe/Tirane"
+    },
+    {
+        "label": "蒂拉斯波尔",
+        "value": "Europe/Tiraspol"
+    },
+    {
+        "label": "乌里扬诺夫斯克",
+        "value": "Europe/Ulyanovsk"
+    },
+    {
+        "label": "乌日霍罗德",
+        "value": "Europe/Uzhgorod"
+    },
+    {
+        "label": "瓦杜兹",
+        "value": "Europe/Vaduz"
+    },
+    {
+        "label": "梵蒂冈",
+        "value": "Europe/Vatican"
+    },
+    {
+        "label": "维也纳",
+        "value": "Europe/Vienna"
+    },
+    {
+        "label": "维尔纽斯",
+        "value": "Europe/Vilnius"
+    },
+    {
+        "label": "伏尔加格勒",
+        "value": "Europe/Volgograd"
+    },
+    {
+        "label": "华沙",
+        "value": "Europe/Warsaw"
+    },
+    {
+        "label": "萨格勒布",
+        "value": "Europe/Zagreb"
+    },
+    {
+        "label": "扎波罗热",
+        "value": "Europe/Zaporozhye"
+    },
+    {
+        "label": "苏黎世",
+        "value": "Europe/Zurich"
+    },
+    {
+        "label": "英国",
+        "value": "GB"
+    },
+    {
+        "label": "英国/爱尔兰",
+        "value": "GB-Eire"
+    },
+    {
+        "label": "格林威治标准时间",
+        "value": "Greenwich"
+    },
+    {
+        "label": "格林尼治标准时间",
+        "value": "Etc/Greenwich"
+    },
+    {
+        "label": "夏威夷-阿留申标准时间",
+        "value": "HST"
+    },
+    {
+        "label": "冰岛",
+        "value": "Iceland"
+    },
+    {
+        "label": "塔那那利佛",
+        "value": "Indian/Antananarivo"
+    },
+    {
+        "label": "查戈斯群岛",
+        "value": "Indian/Chagos"
+    },
+    {
+        "label": "圣诞岛",
+        "value": "Indian/Christmas"
+    },
+    {
+        "label": "科科斯群岛",
+        "value": "Indian/Cocos"
+    },
+    {
+        "label": "科摩罗",
+        "value": "Indian/Comoro"
+    },
+    {
+        "label": "克尔盖伦群岛",
+        "value": "Indian/Kerguelen"
+    },
+    {
+        "label": "马埃岛",
+        "value": "Indian/Mahe"
+    },
+    {
+        "label": "马累",
+        "value": "Indian/Maldives"
+    },
+    {
+        "label": "路易港",
+        "value": "Indian/Mauritius"
+    },
+    {
+        "label": "马约特",
+        "value": "Indian/Mayotte"
+    },
+    {
+        "label": "留尼汪岛",
+        "value": "Indian/Reunion"
+    },
+    {
+        "label": "伊朗",
+        "value": "Iran"
+    },
+    {
+        "label": "以色列",
+        "value": "Israel"
+    },
+    {
+        "label": "牙买加",
+        "value": "Jamaica"
+    },
+    {
+        "label": "夸贾林环礁",
+        "value": "Kwajalein"
+    },
+    {
+        "label": "利比亚",
+        "value": "Libya"
+    },
+    {
+        "label": "中欧时间",
+        "value": "MET"
+    },
+    {
+        "label": "北美山区标准时间",
+        "value": "MST"
+    },
+    {
+        "label": "北美山区时间",
+        "value": "MST7MDT"
+    },
+    {
+        "label": "北下加利福尼亚北部",
+        "value": "Mexico/BajaNorte"
+    },
+    {
+        "label": "北下加利福尼亚南部",
+        "value": "Mexico/BajaSur"
+    },
+    {
+        "label": "墨西哥通用时间",
+        "value": "Mexico/General"
+    },
+    {
+        "label": "新西兰",
+        "value": "NZ"
+    },
+    {
+        "label": "查坦标准时间",
+        "value": "NZ-CHAT"
+    },
+    {
+        "label": "纳瓦霍族保留地",
+        "value": "Navajo"
+    },
+    {
+        "label": "北美太平洋标准时间",
+        "value": "PST8PDT"
+    },
+    {
+        "label": "阿皮亚",
+        "value": "Pacific/Apia"
+    },
+    {
+        "label": "奥克兰",
+        "value": "Pacific/Auckland"
+    },
+    {
+        "label": "布干维尔",
+        "value": "Pacific/Bougainville"
+    },
+    {
+        "label": "查塔姆群岛",
+        "value": "Pacific/Chatham"
+    },
+    {
+        "label": "楚克",
+        "value": "Pacific/Chuuk"
+    },
+    {
+        "label": "复活节岛",
+        "value": "Pacific/Easter"
+    },
+    {
+        "label": "维拉港",
+        "value": "Pacific/Efate"
+    },
+    {
+        "label": "恩德伯里岛",
+        "value": "Pacific/Enderbury"
+    },
+    {
+        "label": "法考福环礁",
+        "value": "Pacific/Fakaofo"
+    },
+    {
+        "label": "苏瓦",
+        "value": "Pacific/Fiji"
+    },
+    {
+        "label": "富纳富提",
+        "value": "Pacific/Funafuti"
+    },
+    {
+        "label": "加拉帕戈斯群岛",
+        "value": "Pacific/Galapagos"
+    },
+    {
+        "label": "甘比尔群岛",
+        "value": "Pacific/Gambier"
+    },
+    {
+        "label": "瓜达尔卡纳尔岛",
+        "value": "Pacific/Guadalcanal"
+    },
+    {
+        "label": "关岛",
+        "value": "Pacific/Guam"
+    },
+    {
+        "label": "檀香山",
+        "value": "Pacific/Honolulu"
+    },
+    {
+        "label": "约翰斯顿环礁",
+        "value": "Pacific/Johnston"
+    },
+    {
+        "label": "坎顿岛",
+        "value": "Pacific/Kanton"
+    },
+    {
+        "label": "基里蒂马蒂岛",
+        "value": "Pacific/Kiritimati"
+    },
+    {
+        "label": "科斯雷",
+        "value": "Pacific/Kosrae"
+    },
+    {
+        "label": "夸贾林环礁",
+        "value": "Pacific/Kwajalein"
+    },
+    {
+        "label": "马朱罗",
+        "value": "Pacific/Majuro"
+    },
+    {
+        "label": "马克萨斯群岛",
+        "value": "Pacific/Marquesas"
+    },
+    {
+        "label": "中途岛",
+        "value": "Pacific/Midway"
+    },
+    {
+        "label": "瑙鲁",
+        "value": "Pacific/Nauru"
+    },
+    {
+        "label": "纽埃",
+        "value": "Pacific/Niue"
+    },
+    {
+        "label": "诺福克岛",
+        "value": "Pacific/Norfolk"
+    },
+    {
+        "label": "努美阿",
+        "value": "Pacific/Noumea"
+    },
+    {
+        "label": "帕果帕果",
+        "value": "Pacific/Pago_Pago"
+    },
+    {
+        "label": "科罗尔",
+        "value": "Pacific/Palau"
+    },
+    {
+        "label": "皮特凯恩群岛",
+        "value": "Pacific/Pitcairn"
+    },
+    {
+        "label": "波纳佩",
+        "value": "Pacific/Pohnpei"
+    },
+    {
+        "label": "波纳佩",
+        "value": "Pacific/Ponape"
+    },
+    {
+        "label": "莫尔兹比港",
+        "value": "Pacific/Port_Moresby"
+    },
+    {
+        "label": "拉罗汤加",
+        "value": "Pacific/Rarotonga"
+    },
+    {
+        "label": "塞班岛",
+        "value": "Pacific/Saipan"
+    },
+    {
+        "label": "萨摩亚",
+        "value": "Pacific/Samoa"
+    },
+    {
+        "label": "美属萨摩亚",
+        "value": "US/Samoa"
+    },
+    {
+        "label": "帕皮提",
+        "value": "Pacific/Tahiti"
+    },
+    {
+        "label": "塔拉瓦",
+        "value": "Pacific/Tarawa"
+    },
+    {
+        "label": "努库阿洛法",
+        "value": "Pacific/Tongatapu"
+    },
+    {
+        "label": "楚克",
+        "value": "Pacific/Truk"
+    },
+    {
+        "label": "威克岛",
+        "value": "Pacific/Wake"
+    },
+    {
+        "label": "马塔乌图",
+        "value": "Pacific/Wallis"
+    },
+    {
+        "label": "雅浦岛",
+        "value": "Pacific/Yap"
+    },
+    {
+        "label": "波兰",
+        "value": "Poland"
+    },
+    {
+        "label": "葡萄牙",
+        "value": "Portugal"
+    },
+    {
+        "label": "土耳其",
+        "value": "Turkey"
+    },
+    {
+        "label": "阿拉斯加",
+        "value": "US/Alaska"
+    },
+    {
+        "label": "阿留申",
+        "value": "US/Aleutian"
+    },
+    {
+        "label": "亚利桑那",
+        "value": "US/Arizona"
+    },
+    {
+        "label": "美国-中部",
+        "value": "US/Central"
+    },
+    {
+        "label": "印第安纳-东部",
+        "value": "US/East-Indiana"
+    },
+    {
+        "label": "美国-东部",
+        "value": "US/Eastern"
+    },
+    {
+        "label": "夏威夷岛",
+        "value": "US/Hawaii"
+    },
+    {
+        "label": "印第安纳斯塔克县",
+        "value": "US/Indiana-Starke"
+    },
+    {
+        "label": "密歇根",
+        "value": "US/Michigan"
+    },
+    {
+        "label": "北美山区标准时间",
+        "value": "US/Mountain"
+    },
+    {
+        "label": "北美太平洋时间",
+        "value": "US/Pacific"
+    },
+    {
+        "label": "西欧时间",
+        "value": "WET"
+    }
+]

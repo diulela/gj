@@ -1,0 +1,61 @@
+.form-item-pop{
+  .fitem-label{
+    font-weight: 500;
+    font-size: 13px;
+    color: #0D0D0D;
+    line-height: 1.1;
+  }
+  .van-popover__wrapper{
+    width: 100%;
+  }
+  .fitem-input{
+    padding-bottom: 16px;
+    border-bottom: .5px solid #E6E6E6;
+    margin-top: 16px;
+    .van-cell{
+      padding: 0;
+      input{
+        &::-webkit-input-placeholder { /* Edge */
+          font-size: 14px;
+          color: #BFBFBF;
+        }
+
+        &::-ms-input-placeholder { /* Internet Explorer 10-11 */
+          font-size: 14px;
+          color: #BFBFBF;
+        }
+
+        &::placeholder {
+          font-size: 14px;
+          color: #BFBFBF;
+        }
+      }
+    }
+    .si-birthday-label{
+      font-size: 14px;
+    }
+    .van-field__control{
+      line-height: 16px;
+    }
+  }
+}
+// .fitem-error-pop{
+//   .van-popover__content{
+//     border-radius: 4px;
+//     background: rgba(0, 0, 0, 0.8)!important;
+//   }
+// }
+// .van-popover--dark .van-popover__arrow{
+//   color: rgba(0, 0, 0, 0.8)!important;
+// }
+// .van-field__control{
+  
+// }
+.fitem-error-box{
+  padding: 8px 12px;
+  .fitem-error-item{
+    i{
+      margin-right: 4px;
+    }
+  }
+}

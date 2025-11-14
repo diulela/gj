@@ -1,0 +1,18 @@
+{
+  "payMoney": "支出金额",
+  "carTime": "打卡时长",
+  "address": "目的地",
+  "preImprest": "预支备用金",
+  "carManage": "车辆管理",
+  "staffNum": "成员数量",
+  "shopping": "购物",
+  "wages": "工资",
+  "maintenance": "维修",
+  "powerRate": "电费",
+  "waterRate": "水费",
+  "gasCost": "燃气费",
+  "manageRate": "物业费",
+  "otherRate": "其他费用",
+  "residueImprest": "剩余备用金",
+  "jop":"职务"
+}
